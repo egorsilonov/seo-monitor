@@ -1,0 +1,4 @@
+httpx==0.27.2
+beautifulsoup4==4.13.5
+lxml==6.0.2
+python-dotenv==1.0.1
