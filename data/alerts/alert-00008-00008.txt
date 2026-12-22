@@ -1,0 +1,9 @@
+Subject: [SEO monitor] HIGH: 1 change(s) on 1 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+1 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    detected: 2026-12-22 00:15:32 UTC
