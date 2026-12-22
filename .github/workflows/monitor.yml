@@ -26,10 +26,17 @@ jobs:
       - uses: actions/checkout@v4
 
       # The database, log and alert copies live in the monitor-state branch.
-      - uses: actions/checkout@v4
-        with:
-          ref: monitor-state
-          path: state
+      # A new copy of the repository has no such branch yet: the first run starts it empty.
+      - name: Get the state
+        env:
+          REPO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          if git ls-remote --exit-code --heads "$REPO" monitor-state >/dev/null; then
+            git clone -q --single-branch --branch monitor-state "$REPO" state
+          else
+            git init -q -b monitor-state state
+            git -C state remote add origin "$REPO"
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -42,8 +49,9 @@ jobs:
         run: python -m seo_monitor ${{ inputs.test_email && '--test-email' || '--once' }}
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://tripasia-test-site-974959403130.asia-southeast1.run.app' }}
+          SITEMAP_URL: ${{ vars.SITEMAP_URL }}
           ALERT_RECIPIENTS: ${{ vars.ALERT_RECIPIENTS }}
-          SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT || '587' }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
@@ -54,8 +62,9 @@ jobs:
         if: always()
         working-directory: state
         run: |
+          [ -d data ] || exit 0   # a test email run on a new copy stores nothing
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data
           git diff --cached --quiet || git commit -qm "chore: state $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          git push -q origin monitor-state
