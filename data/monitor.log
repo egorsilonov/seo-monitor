@@ -114,3 +114,12 @@
 2026-12-22 10:14:20 UTC INFO Check done: 12 pages, 21 requests, 54s, 1 change(s)
 2026-12-22 10:14:20 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi'
 2026-12-22 10:14:21 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00001-00011.txt
+2026-12-22 16:55:34 UTC INFO Reading 6 URL(s) again to confirm changes
+2026-12-22 16:56:14 UTC INFO Check done: 12 pages, 27 requests, 62s, 6 change(s)
+2026-12-22 16:56:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | H1 | 'Your trip across Southeast Asia starts here' -> 'Travel across Southeast Asia by bus, train, ferry and plane'
+2026-12-22 16:56:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)' -> '200'
+2026-12-22 16:56:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | title | 'Krabi Travel Guide 2027 | TripAsia' -> 'Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia'
+2026-12-22 16:56:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | title | 'Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia' -> 'Cheap Bangkok to Chiang Mai Tickets | TripAsia'
+2026-12-22 16:56:14 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | HTTP status | '200' -> '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)'
+2026-12-22 16:56:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'Hanoi to Sapa by bus, train and plane' -> 'Cheap tickets from Hanoi to Sapa'
+2026-12-22 16:56:15 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00012-00017.txt

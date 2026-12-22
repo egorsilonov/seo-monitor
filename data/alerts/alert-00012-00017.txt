@@ -1,0 +1,39 @@
+Subject: [SEO monitor] HIGH: 6 change(s) on 6 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+6 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    detected: 2026-12-22 16:55:31 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [MEDIUM] H1
+    old: Your trip across Southeast Asia starts here
+    new: Travel across Southeast Asia by bus, train, ferry and plane
+    detected: 2026-12-22 16:55:22 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    new: 200
+    detected: 2026-12-22 16:55:25 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] title
+    old: Krabi Travel Guide 2027 | TripAsia
+    new: Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia
+    detected: 2026-12-22 16:55:26 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [MEDIUM] title
+    old: Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia
+    new: Cheap Bangkok to Chiang Mai Tickets | TripAsia
+    detected: 2026-12-22 16:55:29 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] H1
+    old: Hanoi to Sapa by bus, train and plane
+    new: Cheap tickets from Hanoi to Sapa
+    detected: 2026-12-22 16:55:33 UTC
