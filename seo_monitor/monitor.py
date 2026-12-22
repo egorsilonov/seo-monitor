@@ -91,9 +91,9 @@ class Monitor:
                   for u, s in new.items() if u not in suspects}
         for url in states:
             before = old.get(url, {})
-            quiet = [k for k in ("robots_source", "description", "schema") if k in before and before[k] != states[url][k]]
-            if quiet:
-                log.info("Changed but not alerted: %s: %s", url, ", ".join(quiet))
+            for key in ("robots_source", "description", "schema"):
+                if key in before and before[key] != states[url][key]:
+                    log.info("Changed but not alerted: %s | %s | %r -> %r", url, key, before[key], states[url][key])
 
         # Second pass: read every suspect again before believing it.
         alerts: list[dict] = []

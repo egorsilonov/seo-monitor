@@ -78,6 +78,12 @@ def test_cosmetic_changes_are_ignored(site, new):
     assert site.check(a=new) == {}
 
 
+def test_quiet_change_is_logged_with_both_values(site, caplog):
+    caplog.set_level("INFO", logger="seo_monitor")
+    assert site.check(a=page(robots="index,follow")) == {}
+    assert f"{B}/a | robots_source | 'meta: index, follow' -> 'meta: index,follow'" in caplog.text
+
+
 def test_email_failure_does_not_lose_the_alert(site):
     site.mail_fails = True
     site.check(a=page(robots="noindex"))
