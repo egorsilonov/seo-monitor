@@ -1,0 +1,54 @@
+name: SEO monitor
+
+# One check an hour keeps a private repository well inside the free Actions minutes.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-monitor
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # The database, log and alert copies live in the monitor-state branch.
+      - uses: actions/checkout@v4
+        with:
+          ref: monitor-state
+          path: state
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check the site
+        run: python -m seo_monitor --once
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://tripasia-test-site-974959403130.asia-southeast1.run.app' }}
+          ALERT_RECIPIENTS: ${{ vars.ALERT_RECIPIENTS }}
+          SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_PORT: ${{ vars.SMTP_PORT || '587' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          DATA_DIR: state/data
+
+      - name: Save the state
+        if: always()
+        working-directory: state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet || git commit -qm "chore: state $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
