@@ -25,7 +25,9 @@ Every sent email is also copied there. The full log is in `data/monitor.log`.
 
 Tests: `pip install -r requirements-dev.txt && python -m pytest`. They use a fake site, so they need no network.
 
-## Settings (`.env`)
+## Settings
+
+Locally they are read from `.env`. On GitHub Actions only the settings listed in that section are read.
 
 | Setting | Meaning | Default |
 |---|---|---|
@@ -48,10 +50,10 @@ this costs little of the free Actions minutes. To check more often, change the `
 The database, the log and a copy of every alert are committed to the `monitor-state` branch after each check, so the
 history is readable on GitHub. **Actions → SEO monitor → Run workflow** starts a check by hand.
 
-To receive the alerts, only one setting is needed: **Settings → Secrets and variables → Actions → Variables →
-`ALERT_RECIPIENTS`**, one address or several separated by commas.
+All settings are in **Settings → Secrets and variables → Actions**. In this repository the sender is already set up,
+so to receive the alerts only one variable is needed: `ALERT_RECIPIENTS`, one address or several separated by commas.
 
-The sending account is set once by the repository owner. The repository uses [Brevo](https://www.brevo.com)
+The sender is set once by the repository owner. This repository uses [Brevo](https://www.brevo.com)
 (free up to 300 emails a day) over plain SMTP:
 
 | Where | Name | Value |
@@ -61,9 +63,20 @@ The sending account is set once by the repository owner. The repository uses [Br
 | Secrets | `SMTP_USER` | the SMTP login from Brevo → SMTP & API → SMTP |
 | Secrets | `SMTP_PASSWORD` | an SMTP key from the same page |
 
-Any other SMTP server works the same way (`SMTP_PORT` defaults to 587). **Actions → SEO monitor → Run workflow** with
-**test_email** ticked sends a sample alert, to check the settings without waiting for a change on the site.
-`SITE_URL` can be changed as a variable too.
+Any other SMTP server works the same way (variable `SMTP_PORT`, default 587). Without `SMTP_HOST` the run is a dry run:
+alerts are only written to the `monitor-state` branch. **Actions → SEO monitor → Run workflow** with **test_email**
+ticked sends a sample alert, to check the settings without waiting for a change on the site.
+
+Variables read on Actions: `SITE_URL` (default: the demo site), `SITEMAP_URL`, `ALERT_RECIPIENTS`, `SMTP_HOST`,
+`SMTP_PORT`, `SMTP_FROM`; secrets: `SMTP_USER`, `SMTP_PASSWORD`. The other settings keep their defaults.
+
+**To point it at another site**, set the variable `SITE_URL` (and `SITEMAP_URL` if the sitemap is not at
+`/sitemap.xml`). Each host has its own database, so the first check of the new site only stores its baseline and sends
+nothing. The old site's database stays in `monitor-state`; switching back continues from it.
+
+**To run it in your own repository**: fork or copy this repository, open the Actions tab and enable workflows (a fork
+has them off), set the variables and secrets above, and start **Run workflow** once. The first run creates the
+`monitor-state` branch and stores the baseline.
 
 ## What it checks
 
@@ -81,15 +94,15 @@ For every URL in the sitemap and every URL that used to be there, every 3 hours 
 
 Added, because each of these can cost traffic while all the checks above stay green:
 
-| Check | Why |
-|---|---|
-| `robots.txt` rules | One `Disallow: /` closes the whole site. The monitor reads the file but does not obey it, as the task asks |
-| Sitemap files are readable | Otherwise a broken sitemap would hide new and removed pages |
-| Final status of a redirect | A 301 can stay in place while its target becomes a 404 |
-| Amount of text falls by more than half | A broken template can still answer 200 with the right title |
-| Structured data type removed or JSON invalid | The page loses rich results |
-| Meta description added or removed | Usually a template error |
-| `hreflang` | Relevant for a multi-country travel site. The demo site has none today |
+| Check | Why | Severity |
+|---|---|---|
+| `robots.txt` rules | One `Disallow: /` closes the whole site. The monitor reads the file but does not obey it, as the task asks | HIGH |
+| Sitemap files are readable | Otherwise a broken sitemap would hide new and removed pages | HIGH when broken |
+| Final status of a redirect | A 301 can stay in place while its target becomes a 404 | HIGH |
+| Amount of text falls by more than half (from at least 50 words) | A broken template can still answer 200 with the right title | HIGH |
+| Structured data type removed or JSON invalid | The page loses rich results | MEDIUM |
+| Meta description added or removed | Usually a template error | MEDIUM |
+| `hreflang` | Relevant for a multi-country travel site. The demo site has none today | MEDIUM |
 
 ## How it decides that something changed
 
@@ -110,6 +123,7 @@ Added, because each of these can cost traffic while all the checks above stay gr
 
 - Prices, "travellers are searching", card order, nonces, build numbers and timestamps: they change on every request.
 - Wording changes in the meta description. They are logged, not emailed.
+- A directive moving between the meta tag and `X-Robots-Tag` while its value stays the same. Logged, not emailed.
 - New structured data types. Only losing one, or invalid JSON, is an alert.
 - Snippet directives such as `max-snippet`, and directives for other bots such as `bingbot`.
 - `lastmod` in the sitemap, and comments and blank lines in `robots.txt`.
@@ -127,13 +141,17 @@ The User-Agent is `TripAsia-SEO-Monitor/1.0`. A normal check of the demo site is
 - No JavaScript: it sees the HTML that the server sends. The demo site renders its tags on the server.
 - Problems that exist at the first check are the baseline. They are listed in the log, not emailed.
 - It checks sitemap URLs only. It does not discover pages through links.
-- If the monitor itself stops, nobody is told. In production I would add an external heartbeat check.
+- If the monitor itself stops, nobody is told, except that GitHub notifies by email when a run fails. In
+  production I would add an external heartbeat check.
+- GitHub may start scheduled runs late or skip them under load, and it turns schedules off in a public repository after
+  60 days without repository activity.
 - If the mail server accepts an email and the process dies before noting it, that email is sent twice.
-- At one request per second, 15 minutes is enough for about 800 pages. A larger site needs a longer interval.
+- At one request per second, 15 minutes is enough for about 800 pages. A larger site needs a longer interval locally,
+  and a longer `timeout-minutes` in the workflow.
 
 ## Code
 
-`crawler.py` reads the site, `parser.py` extracts the values, `diff.py` decides what matters, `storage.py` keeps the
+`__main__.py` is the command line and the schedule, `config.py` reads the settings, `crawler.py` reads the site, `parser.py` extracts the values, `diff.py` decides what matters, `storage.py` keeps the
 state and the queue, `notifier.py` builds and sends the email, `monitor.py` runs one check.
 
 ## Real run

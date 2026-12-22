@@ -1,8 +1,8 @@
 | # | Task | Status | Notes |
 |---|---|---|---|
 | 1 | Monitor and failure tests | ✅ DONE | 2026-12-21 |
-| 2 | Local run against the demo site | ✅ DONE | Started 2026-12-21, collecting alerts until 2026-12-22 morning |
-| 3 | README | ✅ DONE | 2026-12-21 |
-| 4 | Mail settings and test email | ⏳ PENDING | Needs SMTP secrets in GitHub |
-| 6 | GitHub Actions every 3 hours | ✅ DONE | 2026-12-22 |
-| 5 | Refresh `sample-run/` before submission | ⏳ PENDING | 2026-12-22 |
+| 2 | Local run against the demo site | ✅ DONE | 2026-12-21 12:37 – 2026-12-22 00:06 UTC |
+| 3 | README | ✅ DONE | 2026-12-21, checked against the code 2026-12-22 |
+| 4 | GitHub Actions every 3 hours | ✅ DONE | 2026-12-22 |
+| 5 | Mail through Brevo and test email | ✅ DONE | 2026-12-22 |
+| 6 | Refresh `sample-run/` before submission | ✅ DONE | 2026-12-22 |
