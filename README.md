@@ -50,18 +50,18 @@ this costs little of the free Actions minutes. To check more often, change the `
 The database, the log and a copy of every alert are committed to the `monitor-state` branch after each check, so the
 history is readable on GitHub. **Actions → SEO monitor → Run workflow** starts a check by hand.
 
-All settings are in **Settings → Secrets and variables → Actions**. In this repository the sender is already set up,
-so to receive the alerts only one variable is needed: `ALERT_RECIPIENTS`, one address or several separated by commas.
+All settings are in **Settings → Secrets and variables → Actions**. Who receives the alerts is the variable
+`ALERT_RECIPIENTS`: one address or several separated by commas.
 
-The sender is set once by the repository owner. This repository uses [Brevo](https://www.brevo.com)
-(free up to 300 emails a day) over plain SMTP:
+The sender is set once by the repository owner. This repository uses a Gmail account with an
+[app password](https://myaccount.google.com/apppasswords), which needs 2-Step Verification:
 
 | Where | Name | Value |
 |---|---|---|
-| Variables | `SMTP_HOST` | `smtp-relay.brevo.com` |
-| Variables | `SMTP_FROM` | the sender address verified in Brevo |
-| Secrets | `SMTP_USER` | the SMTP login from Brevo → SMTP & API → SMTP |
-| Secrets | `SMTP_PASSWORD` | an SMTP key from the same page |
+| Variables | `SMTP_HOST` | `smtp.gmail.com` |
+| Variables | `SMTP_FROM` | the Gmail address |
+| Secrets | `SMTP_USER` | the same Gmail address |
+| Secrets | `SMTP_PASSWORD` | the app password, not the account password |
 
 Any other SMTP server works the same way (variable `SMTP_PORT`, default 587). Without `SMTP_HOST` the run is a dry run:
 alerts are only written to the `monitor-state` branch. **Actions → SEO monitor → Run workflow** with **test_email**
@@ -145,6 +145,8 @@ The User-Agent is `TripAsia-SEO-Monitor/1.0`. A normal check of the demo site is
   production I would add an external heartbeat check.
 - GitHub may start scheduled runs late or skip them under load, and it turns schedules off in a public repository after
   60 days without repository activity.
+- "Email sent" in the log means that the mail server accepted the message, not that it reached the inbox. Bounces and
+  blocks by the provider are not seen, so check the inbox after changing the sender (**test_email**).
 - If the mail server accepts an email and the process dies before noting it, that email is sent twice.
 - At one request per second, 15 minutes is enough for about 800 pages. A larger site needs a longer interval locally,
   and a longer `timeout-minutes` in the workflow.
@@ -157,13 +159,15 @@ state and the queue, `notifier.py` builds and sends the email, `monitor.py` runs
 ## Real run
 
 `sample-run/` holds the log and the alerts of a real run against the demo site, from 2026-12-21 12:37 UTC to
-2026-12-22 03:19 UTC: first on a laptop every 15 minutes, then on GitHub Actions every 3 hours. It found 9 changes and
+2026-12-22 03:19 UTC: first on a laptop every 15 minutes, then on GitHub Actions, started by hand. The 3-hour schedule took over after
+that. It found 9 changes and
 no false alarms.
 
 - `alert-00001-00001.txt` to `alert-00008-00008.txt`: email was not configured yet, so these are the text copies (dry run).
-- `alert-00001-00009.txt`: the email that was actually sent through Brevo on 2026-12-22 03:19 UTC. Once mail was set
-  up, the 8 earlier alerts were put back in the outbox, so this one email carries them together with a new H1 change.
-  Each change keeps the time it was first detected.
+- `alert-00001-00009.txt`: the 8 earlier alerts, put back in the outbox, and a new H1 change, in one email. Brevo, the
+  first mail provider, accepted it on 2026-12-22 03:19 UTC, but it never reached the inbox: Brevo then disabled the new
+  account. The sender was therefore changed to Gmail, and a test
+  email sent through it arrived on 2026-12-22. Each change keeps the time it was first detected.
 - `monitor.log`: every check. The "offline, check skipped" lines are from the night the laptop had no network.
 
 The `monitor-state` branch keeps the live state and continues the log after each scheduled check.
