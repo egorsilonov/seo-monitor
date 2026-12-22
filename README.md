@@ -174,3 +174,9 @@ started by hand. It found 11 changes; I saw no false alarms among them.
 - `monitor.log`: every check. The "offline, check skipped" lines are from the night the laptop had no network.
 
 The `monitor-state` branch keeps the live state and continues the log after each check.
+
+## How I worked with AI
+
+Claude Code wrote the code, the tests and this README, and ran the checks. I had it built as a separate GitHub project,
+so that you can run your own copy. I checked the inbox myself: the log said "Email sent", but the alerts sent through
+Brevo had not arrived. I had the sender changed to Gmail and confirmed that the next alert came.
