@@ -138,5 +138,14 @@ state and the queue, `notifier.py` builds and sends the email, `monitor.py` runs
 
 ## Real run
 
-`sample-run/` holds the log and the alerts of a real run against the demo site. Email was not configured in that run, so
-the alerts are the text copies. The `monitor-state` branch continues that run on GitHub Actions.
+`sample-run/` holds the log and the alerts of a real run against the demo site, from 2026-12-21 12:37 UTC to
+2026-12-22 03:19 UTC: first on a laptop every 15 minutes, then on GitHub Actions every 3 hours. It found 9 changes and
+no false alarms.
+
+- `alert-00001-00001.txt` to `alert-00008-00008.txt`: email was not configured yet, so these are the text copies (dry run).
+- `alert-00001-00009.txt`: the email that was actually sent through Brevo on 2026-12-22 03:19 UTC. Once mail was set
+  up, the 8 earlier alerts were put back in the outbox, so this one email carries them together with a new H1 change.
+  Each change keeps the time it was first detected.
+- `monitor.log`: every check. The "offline, check skipped" lines are from the night the laptop had no network.
+
+The `monitor-state` branch keeps the live state and continues the log after each scheduled check.
