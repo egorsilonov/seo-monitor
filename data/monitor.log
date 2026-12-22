@@ -91,3 +91,17 @@
 2026-12-22 00:16:15 UTC INFO Check done: 12 pages, 22 requests, 51s, 1 change(s)
 2026-12-22 00:16:15 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | HTTP status | '200' -> '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)'
 2026-12-22 00:16:15 UTC INFO Email is not configured (dry run), alert written to state/data/alerts/alert-00008-00008.txt
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap: robots_source
+2026-12-22 03:19:09 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi: robots_source
+2026-12-22 03:19:09 UTC INFO Reading 1 URL(s) again to confirm changes
+2026-12-22 03:19:42 UTC INFO Check done: 12 pages, 21 requests, 55s, 1 change(s)
+2026-12-22 03:19:42 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'Hanoi to Sapa' -> 'Hanoi to Sapa by bus, train and plane'
+2026-12-22 03:19:43 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00001-00009.txt
