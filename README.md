@@ -40,6 +40,17 @@ Tests: `pip install -r requirements-dev.txt && python -m pytest`. They use a fak
 
 For Gmail use `smtp.gmail.com`, port 587 and an app password.
 
+## Run it on GitHub Actions
+
+`.github/workflows/monitor.yml` runs one check an hour, which keeps a private repository inside the free minutes.
+The database, the log and a copy of every alert are committed to the `monitor-state` branch after each check, so the
+history is readable on GitHub. **Actions → SEO monitor → Run workflow** starts a check by hand.
+
+To receive the alerts, only one setting is needed: **Settings → Secrets and variables → Actions → Variables →
+`ALERT_RECIPIENTS`**, one address or several separated by commas. The account that sends them is set once by the
+repository owner as the secrets `SMTP_USER` and `SMTP_PASSWORD` (a Gmail address and its app password).
+`SITE_URL`, `SMTP_HOST` and `SMTP_PORT` can be changed as variables too.
+
 ## What it checks
 
 Every 15 minutes, for every URL in the sitemap and every URL that used to be there:
@@ -112,4 +123,4 @@ state and the queue, `notifier.py` builds and sends the email, `monitor.py` runs
 ## Real run
 
 `sample-run/` holds the log and the alerts of a real run against the demo site. Email was not configured in that run, so
-the alerts are the text copies.
+the alerts are the text copies. The `monitor-state` branch continues that run on GitHub Actions.
