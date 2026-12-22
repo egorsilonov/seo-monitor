@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: "Only send a sample alert to ALERT_RECIPIENTS, to check the mail settings"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,7 +39,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Check the site
-        run: python -m seo_monitor --once
+        run: python -m seo_monitor ${{ inputs.test_email && '--test-email' || '--once' }}
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://tripasia-test-site-974959403130.asia-southeast1.run.app' }}
           ALERT_RECIPIENTS: ${{ vars.ALERT_RECIPIENTS }}
@@ -42,6 +47,7 @@ jobs:
           SMTP_PORT: ${{ vars.SMTP_PORT || '587' }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ vars.SMTP_FROM }}
           DATA_DIR: state/data
 
       - name: Save the state

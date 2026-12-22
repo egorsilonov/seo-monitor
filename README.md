@@ -49,9 +49,21 @@ The database, the log and a copy of every alert are committed to the `monitor-st
 history is readable on GitHub. **Actions → SEO monitor → Run workflow** starts a check by hand.
 
 To receive the alerts, only one setting is needed: **Settings → Secrets and variables → Actions → Variables →
-`ALERT_RECIPIENTS`**, one address or several separated by commas. The account that sends them is set once by the
-repository owner as the secrets `SMTP_USER` and `SMTP_PASSWORD` (a Gmail address and its app password).
-`SITE_URL`, `SMTP_HOST` and `SMTP_PORT` can be changed as variables too.
+`ALERT_RECIPIENTS`**, one address or several separated by commas.
+
+The sending account is set once by the repository owner. The repository uses [Brevo](https://www.brevo.com)
+(free up to 300 emails a day) over plain SMTP:
+
+| Where | Name | Value |
+|---|---|---|
+| Variables | `SMTP_HOST` | `smtp-relay.brevo.com` |
+| Variables | `SMTP_FROM` | the sender address verified in Brevo |
+| Secrets | `SMTP_USER` | the SMTP login from Brevo → SMTP & API → SMTP |
+| Secrets | `SMTP_PASSWORD` | an SMTP key from the same page |
+
+Any other SMTP server works the same way (`SMTP_PORT` defaults to 587). **Actions → SEO monitor → Run workflow** with
+**test_email** ticked sends a sample alert, to check the settings without waiting for a change on the site.
+`SITE_URL` can be changed as a variable too.
 
 ## What it checks
 
