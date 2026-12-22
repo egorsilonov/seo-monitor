@@ -110,3 +110,7 @@
 2026-12-22 06:53:11 UTC INFO Check done: 12 pages, 21 requests, 55s, 1 change(s)
 2026-12-22 06:53:11 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | title | 'Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia' -> 'Krabi Travel Guide 2027 | TripAsia'
 2026-12-22 06:53:12 UTC ERROR Email not sent, will retry at the next check: (502, b'5.7.0 Your SMTP account is not yet activated. Please contact us at contact@sendinblue.com to request activation.')
+2026-12-22 10:13:47 UTC INFO Reading 1 URL(s) again to confirm changes
+2026-12-22 10:14:20 UTC INFO Check done: 12 pages, 21 requests, 54s, 1 change(s)
+2026-12-22 10:14:20 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi'
+2026-12-22 10:14:21 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00001-00011.txt
