@@ -1,0 +1,13 @@
+Subject: [SEO monitor] HIGH: 2 change(s) on 1 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+2 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2026-12-21 18:07:51 UTC
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2026-12-21 18:07:51 UTC
