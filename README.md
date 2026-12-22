@@ -147,6 +147,8 @@ The User-Agent is `TripAsia-SEO-Monitor/1.0`. A normal check of the demo site is
   60 days without repository activity.
 - "Email sent" in the log means that the mail server accepted the message, not that it reached the inbox. Bounces and
   blocks by the provider are not seen, so check the inbox after changing the sender (**test_email**).
+- Alerts can land in spam: the real one did in Yandex Mail. Mark the first one as "not spam" and add the sender to the
+  contacts. In production I would send from a company domain with SPF, DKIM and DMARC.
 - If the mail server accepts an email and the process dies before noting it, that email is sent twice.
 - At one request per second, 15 minutes is enough for about 800 pages. A larger site needs a longer interval locally,
   and a longer `timeout-minutes` in the workflow.
@@ -159,15 +161,16 @@ state and the queue, `notifier.py` builds and sends the email, `monitor.py` runs
 ## Real run
 
 `sample-run/` holds the log and the alerts of a real run against the demo site, from 2026-12-21 12:37 UTC to
-2026-12-22 03:19 UTC: first on a laptop every 15 minutes, then on GitHub Actions, started by hand. The 3-hour schedule took over after
-that. It found 9 changes and
-no false alarms.
+2026-12-22 10:14 UTC: first on a laptop every 15 minutes, then on GitHub Actions, partly on the schedule and partly
+started by hand. It found 11 changes; I saw no false alarms among them.
 
-- `alert-00001-00001.txt` to `alert-00008-00008.txt`: email was not configured yet, so these are the text copies (dry run).
-- `alert-00001-00009.txt`: the 8 earlier alerts, put back in the outbox, and a new H1 change, in one email. Brevo, the
-  first mail provider, accepted it on 2026-12-22 03:19 UTC, but it never reached the inbox: Brevo then disabled the new
-  account. The sender was therefore changed to Gmail, and a test
-  email sent through it arrived on 2026-12-22. Each change keeps the time it was first detected.
+- `alert-00001-00011.txt`: **the email that arrived**, sent through Gmail on 2026-12-22 10:14 UTC, with all 11 changes.
+  Yandex Mail put it in the spam folder, see Known limits.
+  The first 10 had not been delivered before, so they were waiting in the outbox. Each keeps the time it was first detected.
+- `alert-00001-00001.txt` to `alert-00008-00008.txt`: text copies from the time when email was not configured (dry run).
+- `alert-00001-00009.txt` and `alert-00010-00010.txt`: emails that did not arrive. Brevo, the first mail provider,
+  accepted one, never delivered it and then disabled the new account; it refused the other. The sender was therefore
+  changed to Gmail, and the 9 alerts that the log calls sent were put back in the outbox by hand.
 - `monitor.log`: every check. The "offline, check skipped" lines are from the night the laptop had no network.
 
-The `monitor-state` branch keeps the live state and continues the log after each scheduled check.
+The `monitor-state` branch keeps the live state and continues the log after each check.
