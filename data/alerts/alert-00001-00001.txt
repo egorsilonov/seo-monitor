@@ -1,0 +1,9 @@
+Subject: [SEO monitor] MEDIUM: 1 change(s) on 1 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+1 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [MEDIUM] follow directive
+    old: nofollow (meta: index, nofollow)
+    new: follow (meta: index, follow)
+    detected: 2026-12-21 14:06:55 UTC
