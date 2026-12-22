@@ -1,9 +1,10 @@
 name: SEO monitor
 
-# One check an hour keeps a private repository well inside the free Actions minutes.
+# Every 3 hours: enough for a site that changes every few hours, and cheap in Actions minutes.
+# Change the cron line to check more often.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:

@@ -42,7 +42,9 @@ For Gmail use `smtp.gmail.com`, port 587 and an app password.
 
 ## Run it on GitHub Actions
 
-`.github/workflows/monitor.yml` runs one check an hour, which keeps a private repository inside the free minutes.
+`.github/workflows/monitor.yml` runs one check **every 3 hours** (at minute 17, UTC). A check takes about a minute, so
+this costs little of the free Actions minutes. To check more often, change the `cron` line, for example to
+`17 * * * *` for every hour. GitHub may start scheduled runs some minutes late.
 The database, the log and a copy of every alert are committed to the `monitor-state` branch after each check, so the
 history is readable on GitHub. **Actions → SEO monitor → Run workflow** starts a check by hand.
 
@@ -53,7 +55,8 @@ repository owner as the secrets `SMTP_USER` and `SMTP_PASSWORD` (a Gmail address
 
 ## What it checks
 
-Every 15 minutes, for every URL in the sitemap and every URL that used to be there:
+For every URL in the sitemap and every URL that used to be there, every 3 hours on GitHub Actions and every
+15 minutes when run locally (`CHECK_INTERVAL_MINUTES`):
 
 | Check | Severity |
 |---|---|
@@ -107,7 +110,8 @@ The User-Agent is `TripAsia-SEO-Monitor/1.0`. A normal check of the demo site is
 
 ## Known limits
 
-- A change that appears and is rolled back between two checks is not seen.
+- A change that appears and is rolled back between two checks is not seen. With checks every 3 hours that window is
+  wide; it is a choice of cost over coverage, and the interval is one line to change.
 - No JavaScript: it sees the HTML that the server sends. The demo site renders its tags on the server.
 - Problems that exist at the first check are the baseline. They are listed in the log, not emailed.
 - It checks sitemap URLs only. It does not discover pages through links.
