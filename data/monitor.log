@@ -140,3 +140,10 @@
 2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | title | 'undefined | TripAsia' -> 'Phuket to Krabi by Ferry, Bus or Minivan | TripAsia'
 2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | H1 | 'undefined' -> 'Phuket to Krabi'
 2026-12-23 06:12:48 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00021-00028.txt
+2026-12-23 13:58:56 UTC INFO Reading 4 URL(s) again to confirm changes
+2026-12-23 13:59:33 UTC INFO Check done: 12 pages, 23 requests, 53s, 4 change(s)
+2026-12-23 13:59:33 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | H1 | 'Travel across Southeast Asia by bus, train, ferry and plane' -> 'Your trip across Southeast Asia starts here'
+2026-12-23 13:59:33 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/about' -> '(none)'
+2026-12-23 13:59:33 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | H1 | 'Travel to Krabi' -> '(none)'
+2026-12-23 13:59:33 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | follow directive | 'nofollow (meta: index, nofollow)' -> 'follow (meta: index, follow)'
+2026-12-23 13:59:35 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00029-00032.txt

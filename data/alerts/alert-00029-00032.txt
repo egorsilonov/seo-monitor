@@ -1,0 +1,27 @@
+Subject: [SEO monitor] HIGH: 4 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+4 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+    new: (none)
+    detected: 2026-12-23 13:58:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [HIGH] H1
+    old: Travel to Krabi
+    new: (none)
+    detected: 2026-12-23 13:58:49 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [MEDIUM] H1
+    old: Travel across Southeast Asia by bus, train, ferry and plane
+    new: Your trip across Southeast Asia starts here
+    detected: 2026-12-23 13:58:45 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] follow directive
+    old: nofollow (meta: index, nofollow)
+    new: follow (meta: index, follow)
+    detected: 2026-12-23 13:58:54 UTC
