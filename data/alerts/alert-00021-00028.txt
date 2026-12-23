@@ -1,0 +1,49 @@
+Subject: [SEO monitor] HIGH: 8 change(s) on 7 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+8 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+    detected: 2026-12-23 06:11:58 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+    new: (none)
+    detected: 2026-12-23 06:11:59 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [HIGH] follow directive
+    old: follow (meta: index, follow)
+    new: nofollow (meta: index, nofollow)
+    detected: 2026-12-23 06:12:06 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [MEDIUM] title
+    old: Cheap Bangkok to Chiang Mai Tickets | TripAsia
+    new: Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia
+    detected: 2026-12-23 06:12:04 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    new: 200
+    detected: 2026-12-23 06:12:05 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] H1
+    old: Cheap tickets from Hanoi to Sapa
+    new: Hanoi to Sapa
+    detected: 2026-12-23 06:12:07 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [MEDIUM] title
+    old: undefined | TripAsia
+    new: Phuket to Krabi by Ferry, Bus or Minivan | TripAsia
+    detected: 2026-12-23 06:12:08 UTC
+  [MEDIUM] H1
+    old: undefined
+    new: Phuket to Krabi
+    detected: 2026-12-23 06:12:08 UTC

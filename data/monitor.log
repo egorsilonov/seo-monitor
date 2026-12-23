@@ -129,3 +129,14 @@
 2026-12-22 23:16:47 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | title | 'Phuket to Krabi by Ferry, Bus or Minivan | TripAsia' -> 'undefined | TripAsia'
 2026-12-22 23:16:47 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | H1 | 'Phuket to Krabi' -> 'undefined'
 2026-12-22 23:16:49 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00018-00020.txt
+2026-12-23 06:12:08 UTC INFO Reading 7 URL(s) again to confirm changes
+2026-12-23 06:12:48 UTC INFO Check done: 12 pages, 26 requests, 60s, 8 change(s)
+2026-12-23 06:12:48 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai'
+2026-12-23 06:12:48 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi' -> '(none)'
+2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | title | 'Cheap Bangkok to Chiang Mai Tickets | TripAsia' -> 'Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia'
+2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)' -> '200'
+2026-12-23 06:12:48 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | follow directive | 'follow (meta: index, follow)' -> 'nofollow (meta: index, nofollow)'
+2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'Cheap tickets from Hanoi to Sapa' -> 'Hanoi to Sapa'
+2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | title | 'undefined | TripAsia' -> 'Phuket to Krabi by Ferry, Bus or Minivan | TripAsia'
+2026-12-23 06:12:48 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | H1 | 'undefined' -> 'Phuket to Krabi'
+2026-12-23 06:12:48 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00021-00028.txt
