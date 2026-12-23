@@ -1,0 +1,27 @@
+Subject: [SEO monitor] HIGH: 4 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+4 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+    detected: 2026-12-23 20:46:09 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+    detected: 2026-12-23 20:46:11 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+    new: (none)
+    detected: 2026-12-23 20:46:13 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] H1
+    old: (none)
+    new: Travel to Krabi
+    detected: 2026-12-23 20:46:12 UTC

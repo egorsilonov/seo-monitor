@@ -147,3 +147,18 @@
 2026-12-23 13:59:33 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | H1 | 'Travel to Krabi' -> '(none)'
 2026-12-23 13:59:33 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | follow directive | 'nofollow (meta: index, nofollow)' -> 'follow (meta: index, follow)'
 2026-12-23 13:59:35 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00029-00032.txt
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-23 20:46:20 UTC INFO Reading 4 URL(s) again to confirm changes
+2026-12-23 20:46:56 UTC INFO Check done: 12 pages, 23 requests, 57s, 4 change(s)
+2026-12-23 20:46:56 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/about'
+2026-12-23 20:46:56 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi'
+2026-12-23 20:46:56 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | H1 | '(none)' -> 'Travel to Krabi'
+2026-12-23 20:46:56 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping' -> '(none)'
+2026-12-23 20:46:57 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00033-00036.txt
