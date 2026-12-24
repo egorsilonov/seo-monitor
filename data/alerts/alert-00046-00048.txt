@@ -1,0 +1,21 @@
+Subject: [SEO monitor] HIGH: 3 change(s) on 3 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+3 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+    detected: 2026-12-24 18:53:30 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [HIGH] canonical
+    old: https://staging.tripasia.example/routes/phuket-to-krabi
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+    detected: 2026-12-24 18:53:37 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [MEDIUM] title
+    old: Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia
+    new: Island hopping in the Andaman Sea | TripAsia
+    detected: 2026-12-24 18:53:29 UTC
