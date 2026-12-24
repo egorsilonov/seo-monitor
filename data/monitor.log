@@ -168,3 +168,19 @@
 2026-12-24 01:33:03 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '404' -> '200'
 2026-12-24 01:33:03 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'no' -> 'yes'
 2026-12-24 01:33:04 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00037-00039.txt
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-24 10:36:11 UTC INFO Reading 6 URL(s) again to confirm changes
+2026-12-24 10:36:50 UTC INFO Check done: 13 pages, 26 requests, 56s, 6 change(s)
+2026-12-24 10:36:50 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | H1 | 'Your trip across Southeast Asia starts here' -> 'Travel across Southeast Asia by bus, train, ferry and plane'
+2026-12-24 10:36:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping'
+2026-12-24 10:36:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains' -> '(none)'
+2026-12-24 10:36:50 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | HTTP status | '404' -> '200'
+2026-12-24 10:36:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa' -> 'http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa'
+2026-12-24 10:36:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi' -> 'https://staging.tripasia.example/routes/phuket-to-krabi'
+2026-12-24 10:36:51 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00040-00045.txt

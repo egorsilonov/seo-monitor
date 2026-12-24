@@ -1,0 +1,39 @@
+Subject: [SEO monitor] HIGH: 6 change(s) on 6 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+6 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+    detected: 2026-12-24 10:36:04 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+    new: (none)
+    detected: 2026-12-24 10:36:05 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+    new: http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+    detected: 2026-12-24 10:36:09 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+    new: https://staging.tripasia.example/routes/phuket-to-krabi
+    detected: 2026-12-24 10:36:11 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [MEDIUM] H1
+    old: Your trip across Southeast Asia starts here
+    new: Travel across Southeast Asia by bus, train, ferry and plane
+    detected: 2026-12-24 10:35:58 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] HTTP status
+    old: 404
+    new: 200
+    detected: 2026-12-24 10:36:08 UTC
