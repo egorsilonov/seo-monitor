@@ -1,0 +1,19 @@
+Subject: [SEO monitor] HIGH: 3 change(s) on 2 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+3 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2026-12-24 01:32:25 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [MEDIUM] HTTP status
+    old: 404
+    new: 200
+    detected: 2026-12-24 01:32:27 UTC
+  [MEDIUM] in sitemap
+    old: no
+    new: yes
+    detected: 2026-12-24 01:32:27 UTC
