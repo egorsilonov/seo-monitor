@@ -195,3 +195,9 @@
 2026-12-25 01:26:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | title | 'Island hopping in the Andaman Sea | TripAsia' -> 'Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia'
 2026-12-25 01:26:14 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | canonical | 'http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa'
 2026-12-25 01:26:15 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00049-00050.txt
+2026-12-25 10:44:46 UTC INFO Reading 3 URL(s) again to confirm changes
+2026-12-25 10:45:21 UTC INFO Check done: 13 pages, 23 requests, 52s, 3 change(s)
+2026-12-25 10:45:21 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | follow directive | 'follow (meta: index, follow)' -> 'nofollow (meta: index, nofollow)'
+2026-12-25 10:45:21 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | H1 | 'Travel to Chiang Mai' -> 'Chiang Mai travel guide'
+2026-12-25 10:45:21 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | title | 'Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia' -> 'Things to Do in Krabi | TripAsia'
+2026-12-25 10:45:23 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00051-00053.txt

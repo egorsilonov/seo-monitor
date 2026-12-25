@@ -1,0 +1,21 @@
+Subject: [SEO monitor] HIGH: 3 change(s) on 3 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+3 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [HIGH] follow directive
+    old: follow (meta: index, follow)
+    new: nofollow (meta: index, nofollow)
+    detected: 2026-12-25 10:44:34 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [MEDIUM] H1
+    old: Travel to Chiang Mai
+    new: Chiang Mai travel guide
+    detected: 2026-12-25 10:44:35 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] title
+    old: Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia
+    new: Things to Do in Krabi | TripAsia
+    detected: 2026-12-25 10:44:37 UTC
