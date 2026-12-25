@@ -1,0 +1,15 @@
+Subject: [SEO monitor] HIGH: 2 change(s) on 2 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+2 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [HIGH] canonical
+    old: http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+    detected: 2026-12-25 01:25:37 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [MEDIUM] title
+    old: Island hopping in the Andaman Sea | TripAsia
+    new: Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia
+    detected: 2026-12-25 01:25:32 UTC

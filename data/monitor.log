@@ -190,3 +190,8 @@
 2026-12-24 18:54:12 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains'
 2026-12-24 18:54:12 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | canonical | 'https://staging.tripasia.example/routes/phuket-to-krabi' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi'
 2026-12-24 18:54:13 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00046-00048.txt
+2026-12-25 01:25:39 UTC INFO Reading 2 URL(s) again to confirm changes
+2026-12-25 01:26:14 UTC INFO Check done: 13 pages, 22 requests, 52s, 2 change(s)
+2026-12-25 01:26:14 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | title | 'Island hopping in the Andaman Sea | TripAsia' -> 'Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia'
+2026-12-25 01:26:14 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | canonical | 'http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa'
+2026-12-25 01:26:15 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00049-00050.txt
