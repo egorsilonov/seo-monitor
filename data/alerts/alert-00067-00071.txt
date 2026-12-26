@@ -1,0 +1,31 @@
+Subject: [SEO monitor] HIGH: 5 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+5 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2026-12-26 17:43:28 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] index directive
+    old: index (meta: index,follow)
+    new: noindex (meta: index, follow; X-Robots-Tag: noindex)
+    detected: 2026-12-26 17:43:29 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [MEDIUM] H1
+    old: (none)
+    new: Bangkok to Pattaya
+    detected: 2026-12-26 17:43:35 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [MEDIUM] HTTP status
+    old: 404
+    new: 200
+    detected: 2026-12-26 17:43:38 UTC
+  [MEDIUM] in sitemap
+    old: no
+    new: yes
+    detected: 2026-12-26 17:43:38 UTC
