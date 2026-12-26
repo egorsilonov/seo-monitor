@@ -1,0 +1,33 @@
+Subject: [SEO monitor] HIGH: 5 change(s) on 5 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+5 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    detected: 2026-12-26 10:14:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [HIGH] H1
+    old: Bangkok to Pattaya
+    new: (none)
+    detected: 2026-12-26 10:14:49 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, follow)
+    new: index (meta: index,follow)
+    detected: 2026-12-26 10:14:50 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] H1
+    old: (none)
+    new: Hanoi to Sapa
+    detected: 2026-12-26 10:14:51 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, follow)
+    new: index (meta: index,follow)
+    detected: 2026-12-26 10:14:52 UTC
