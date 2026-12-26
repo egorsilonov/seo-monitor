@@ -1,0 +1,15 @@
+Subject: [SEO monitor] HIGH: 2 change(s) on 2 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+2 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [HIGH] index directive
+    old: index (meta: index,follow)
+    new: noindex (meta: noindex, follow)
+    detected: 2026-12-26 01:17:13 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [HIGH] index directive
+    old: index (meta: index,follow)
+    new: noindex (meta: noindex, follow)
+    detected: 2026-12-26 01:17:15 UTC
