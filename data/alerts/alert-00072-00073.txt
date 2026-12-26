@@ -1,0 +1,15 @@
+Subject: [SEO monitor] MEDIUM: 2 change(s) on 2 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+2 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [MEDIUM] H1
+    old: Travel across Southeast Asia by bus, train, ferry and plane
+    new: Your trip across Southeast Asia starts here
+    detected: 2026-12-26 21:59:02 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    new: 200
+    detected: 2026-12-26 21:59:07 UTC
