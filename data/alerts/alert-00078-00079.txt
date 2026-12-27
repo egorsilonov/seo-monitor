@@ -1,0 +1,15 @@
+Subject: [SEO monitor] HIGH: 2 change(s) on 2 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+2 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2026-12-27 13:31:57 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [MEDIUM] H1
+    old: Your trip across Southeast Asia starts here
+    new: Travel across Southeast Asia by bus, train, ferry and plane
+    detected: 2026-12-27 13:31:55 UTC
