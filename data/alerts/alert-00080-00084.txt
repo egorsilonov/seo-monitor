@@ -1,0 +1,31 @@
+Subject: [SEO monitor] HIGH: 5 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+5 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+    new: (none)
+    detected: 2026-12-27 19:51:34 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [MEDIUM] title
+    old: About TripAsia | TripAsia
+    new: Who We Are | TripAsia
+    detected: 2026-12-27 19:51:35 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [MEDIUM] HTTP status
+    old: 404
+    new: 200
+    detected: 2026-12-27 19:51:36 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    new: 200
+    detected: 2026-12-27 19:51:37 UTC
+  [MEDIUM] index directive
+    old: noindex (meta: index, follow; X-Robots-Tag: noindex)
+    new: index (meta: index,follow)
+    detected: 2026-12-27 19:51:37 UTC

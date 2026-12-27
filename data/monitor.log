@@ -290,3 +290,11 @@
 2026-12-27 13:32:42 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | H1 | 'Your trip across Southeast Asia starts here' -> 'Travel across Southeast Asia by bus, train, ferry and plane'
 2026-12-27 13:32:42 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | HTTP status | '200' -> '404'
 2026-12-27 13:32:43 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00078-00079.txt
+2026-12-27 19:51:46 UTC INFO Reading 4 URL(s) again to confirm changes
+2026-12-27 19:52:22 UTC INFO Check done: 12 pages, 23 requests, 53s, 5 change(s)
+2026-12-27 19:52:22 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/' -> '(none)'
+2026-12-27 19:52:22 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | title | 'About TripAsia | TripAsia' -> 'Who We Are | TripAsia'
+2026-12-27 19:52:22 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | HTTP status | '404' -> '200'
+2026-12-27 19:52:22 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)' -> '200'
+2026-12-27 19:52:22 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | index directive | 'noindex (meta: index, follow; X-Robots-Tag: noindex)' -> 'index (meta: index,follow)'
+2026-12-27 19:52:23 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00080-00084.txt
