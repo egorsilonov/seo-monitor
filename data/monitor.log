@@ -269,3 +269,10 @@
 2026-12-26 21:59:49 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | H1 | 'Travel across Southeast Asia by bus, train, ferry and plane' -> 'Your trip across Southeast Asia starts here'
 2026-12-26 21:59:49 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)' -> '200'
 2026-12-26 21:59:50 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00072-00073.txt
+2026-12-27 05:56:34 UTC INFO Reading 3 URL(s) again to confirm changes
+2026-12-27 05:57:10 UTC INFO Check done: 13 pages, 25 requests, 55s, 4 change(s)
+2026-12-27 05:57:10 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | HTTP status | '404' -> '200'
+2026-12-27 05:57:10 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | HTTP status | '200' -> '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)'
+2026-12-27 05:57:10 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '200' -> '404'
+2026-12-27 05:57:10 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'yes' -> 'no'
+2026-12-27 05:57:11 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00074-00077.txt
