@@ -1,0 +1,27 @@
+Subject: [SEO monitor] HIGH: 4 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+4 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+    detected: 2026-12-28 01:18:20 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi-province (final status: 200)
+    detected: 2026-12-28 01:18:25 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [MEDIUM] title
+    old: Who We Are | TripAsia
+    new: About TripAsia | TripAsia
+    detected: 2026-12-28 01:18:21 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] title
+    old: Bangkok to Siem Reap by Bus or Flight | TripAsia
+    new: Cheap Bangkok to Siem Reap Tickets | TripAsia
+    detected: 2026-12-28 01:18:31 UTC
