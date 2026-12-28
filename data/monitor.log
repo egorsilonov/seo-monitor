@@ -305,3 +305,20 @@
 2026-12-28 01:19:10 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | HTTP status | '200' -> '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi-province (final status: 200)'
 2026-12-28 01:19:10 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | title | 'Bangkok to Siem Reap by Bus or Flight | TripAsia' -> 'Cheap Bangkok to Siem Reap Tickets | TripAsia'
 2026-12-28 01:19:11 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00085-00088.txt
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | robots_source | 'meta: index,follow' -> 'meta: index, follow'
+2026-12-28 11:46:48 UTC INFO Reading 5 URL(s) again to confirm changes
+2026-12-28 11:47:26 UTC INFO Check done: 12 pages, 24 requests, 54s, 7 change(s)
+2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi-province (final status: 200)' -> '200'
+2026-12-28 11:47:26 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | index directive | 'index (meta: index,follow)' -> 'noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)'
+2026-12-28 11:47:26 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | follow directive | 'follow (meta: index,follow)' -> 'nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)'
+2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | title | 'Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia' -> 'Cheap Bangkok to Chiang Mai Tickets | TripAsia'
+2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | title | 'Cheap Bangkok to Siem Reap Tickets | TripAsia' -> 'Bangkok to Siem Reap by Bus or Flight | TripAsia'
+2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | title | 'Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia' -> 'undefined | TripAsia'
+2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'Hanoi to Sapa' -> 'undefined'
+2026-12-28 11:47:27 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00089-00095.txt

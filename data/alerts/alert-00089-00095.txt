@@ -1,0 +1,41 @@
+Subject: [SEO monitor] HIGH: 7 change(s) on 5 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+7 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [HIGH] index directive
+    old: index (meta: index,follow)
+    new: noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)
+    detected: 2026-12-28 11:46:43 UTC
+  [HIGH] follow directive
+    old: follow (meta: index,follow)
+    new: nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)
+    detected: 2026-12-28 11:46:43 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi-province (final status: 200)
+    new: 200
+    detected: 2026-12-28 11:46:41 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [MEDIUM] title
+    old: Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia
+    new: Cheap Bangkok to Chiang Mai Tickets | TripAsia
+    detected: 2026-12-28 11:46:44 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] title
+    old: Cheap Bangkok to Siem Reap Tickets | TripAsia
+    new: Bangkok to Siem Reap by Bus or Flight | TripAsia
+    detected: 2026-12-28 11:46:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] title
+    old: Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia
+    new: undefined | TripAsia
+    detected: 2026-12-28 11:46:47 UTC
+  [MEDIUM] H1
+    old: Hanoi to Sapa
+    new: undefined
+    detected: 2026-12-28 11:46:47 UTC
