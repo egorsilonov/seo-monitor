@@ -322,3 +322,22 @@
 2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | title | 'Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia' -> 'undefined | TripAsia'
 2026-12-28 11:47:26 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'Hanoi to Sapa' -> 'undefined'
 2026-12-28 11:47:27 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00089-00095.txt
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-28 22:37:56 UTC INFO Reading 5 URL(s) again to confirm changes
+2026-12-28 22:38:34 UTC INFO Check done: 13 pages, 25 requests, 55s, 8 change(s)
+2026-12-28 22:38:34 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | HTTP status | '200' -> '404'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | index directive | 'noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)' -> 'index (meta: index,follow)'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | follow directive | 'nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)' -> 'follow (meta: index,follow)'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | title | 'Cheap Bangkok to Chiang Mai Tickets | TripAsia' -> 'Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | title | 'undefined | TripAsia' -> 'Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'undefined' -> 'Hanoi to Sapa'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '404' -> '200'
+2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'no' -> 'yes'
+2026-12-28 22:38:35 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00096-00103.txt
