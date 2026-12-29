@@ -364,3 +364,14 @@
 2026-12-29 17:23:37 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'yes' -> 'no'
 2026-12-29 17:23:37 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | H1 | 'Phuket to Krabi' -> 'Phuket to Krabi by bus, train and plane'
 2026-12-29 17:23:38 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00107-00113.txt
+2026-12-29 23:45:47 UTC INFO Reading 8 URL(s) again to confirm changes
+2026-12-29 23:46:29 UTC INFO Check done: 12 pages, 29 requests, 59s, 8 change(s)
+2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | title | 'About TripAsia | TripAsia' -> 'Who We Are | TripAsia'
+2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | index directive | 'noindex (meta: noindex, follow)' -> 'index (meta: index, follow)'
+2026-12-29 23:46:29 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | HTTP status | '200' -> '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)'
+2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | title | 'Thailand Overnight Trains: Classes, Routes and Tips | TripAsia' -> "Thailand's overnight trains: a practical guide | TripAsia"
+2026-12-29 23:46:29 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai'
+2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | H1 | '(none)' -> 'Bangkok to Pattaya'
+2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | index directive | 'noindex (meta: noindex, follow)' -> 'index (meta: index, follow)'
+2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | H1 | 'Phuket to Krabi by bus, train and plane' -> 'Phuket to Krabi'
+2026-12-29 23:46:30 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00114-00121.txt

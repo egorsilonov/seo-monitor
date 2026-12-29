@@ -1,0 +1,51 @@
+Subject: [SEO monitor] HIGH: 8 change(s) on 8 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+8 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    detected: 2026-12-29 23:45:41 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+    detected: 2026-12-29 23:45:43 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [MEDIUM] title
+    old: About TripAsia | TripAsia
+    new: Who We Are | TripAsia
+    detected: 2026-12-29 23:45:36 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, follow)
+    new: index (meta: index, follow)
+    detected: 2026-12-29 23:45:38 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [MEDIUM] title
+    old: Thailand Overnight Trains: Classes, Routes and Tips | TripAsia
+    new: Thailand's overnight trains: a practical guide | TripAsia
+    detected: 2026-12-29 23:45:42 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [MEDIUM] H1
+    old: (none)
+    new: Bangkok to Pattaya
+    detected: 2026-12-29 23:45:44 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, follow)
+    new: index (meta: index, follow)
+    detected: 2026-12-29 23:45:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [MEDIUM] H1
+    old: Phuket to Krabi by bus, train and plane
+    new: Phuket to Krabi
+    detected: 2026-12-29 23:45:47 UTC
