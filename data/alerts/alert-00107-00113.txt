@@ -1,0 +1,43 @@
+Subject: [SEO monitor] HIGH: 7 change(s) on 6 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+7 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] index directive
+    old: index (meta: index,follow)
+    new: noindex (meta: noindex, follow)
+    detected: 2026-12-29 17:22:49 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [HIGH] H1
+    old: Bangkok to Pattaya
+    new: (none)
+    detected: 2026-12-29 17:22:55 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [HIGH] index directive
+    old: index (meta: index,follow)
+    new: noindex (meta: noindex, follow)
+    detected: 2026-12-29 17:22:57 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2026-12-29 17:22:58 UTC
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2026-12-29 17:22:58 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] H1
+    old: Krabi travel guide
+    new: Travel to Krabi
+    detected: 2026-12-29 17:22:50 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [MEDIUM] H1
+    old: Phuket to Krabi
+    new: Phuket to Krabi by bus, train and plane
+    detected: 2026-12-29 17:22:59 UTC
