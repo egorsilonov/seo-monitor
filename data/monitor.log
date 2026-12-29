@@ -341,3 +341,9 @@
 2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '404' -> '200'
 2026-12-28 22:38:34 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'no' -> 'yes'
 2026-12-28 22:38:35 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00096-00103.txt
+2026-12-29 07:19:49 UTC INFO Reading 3 URL(s) again to confirm changes
+2026-12-29 07:20:24 UTC INFO Check done: 13 pages, 23 requests, 53s, 3 change(s)
+2026-12-29 07:20:24 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | HTTP status | '404' -> '200'
+2026-12-29 07:20:24 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | H1 | 'Travel to Krabi' -> 'Krabi travel guide'
+2026-12-29 07:20:24 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai' -> '(none)'
+2026-12-29 07:20:25 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00104-00106.txt
