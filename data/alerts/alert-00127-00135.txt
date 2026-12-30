@@ -1,0 +1,51 @@
+Subject: [SEO monitor] HIGH: 9 change(s) on 6 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+9 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [HIGH] index directive
+    old: index (meta: index, follow)
+    new: noindex (meta: noindex, nofollow)
+    detected: 2026-12-30 17:06:50 UTC
+  [HIGH] follow directive
+    old: follow (meta: index, follow)
+    new: nofollow (meta: noindex, nofollow)
+    detected: 2026-12-30 17:06:50 UTC
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+    detected: 2026-12-30 17:06:50 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [MEDIUM] title
+    old: Who We Are | TripAsia
+    new: About TripAsia | TripAsia
+    detected: 2026-12-30 17:06:51 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [MEDIUM] title
+    old: Chiang Mai Travel Guide: Getting There and Around | TripAsia
+    new: How to Get to Chiang Mai | TripAsia
+    detected: 2026-12-30 17:06:52 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/ (final status: 200)
+    new: 200
+    detected: 2026-12-30 17:06:55 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, nofollow)
+    new: index (meta: index, follow)
+    detected: 2026-12-30 17:06:56 UTC
+  [MEDIUM] follow directive
+    old: nofollow (meta: noindex, nofollow)
+    new: follow (meta: index, follow)
+    detected: 2026-12-30 17:06:56 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] H1
+    old: Cheap tickets from Bangkok to Siem Reap
+    new: Bangkok to Siem Reap
+    detected: 2026-12-30 17:06:59 UTC
