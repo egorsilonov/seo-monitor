@@ -395,3 +395,12 @@
 2026-12-30 17:07:40 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | follow directive | 'nofollow (meta: noindex, nofollow)' -> 'follow (meta: index, follow)'
 2026-12-30 17:07:40 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | H1 | 'Cheap tickets from Bangkok to Siem Reap' -> 'Bangkok to Siem Reap'
 2026-12-30 17:07:41 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00127-00135.txt
+2026-12-30 23:43:25 UTC INFO Reading 4 URL(s) again to confirm changes
+2026-12-30 23:44:02 UTC INFO Check done: 13 pages, 24 requests, 54s, 6 change(s)
+2026-12-30 23:44:02 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | index directive | 'noindex (meta: noindex, nofollow)' -> 'index (meta: index, follow)'
+2026-12-30 23:44:02 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | follow directive | 'nofollow (meta: noindex, nofollow)' -> 'follow (meta: index, follow)'
+2026-12-30 23:44:02 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | in sitemap | 'yes' -> 'no'
+2026-12-30 23:44:02 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | title | 'How to Get to Chiang Mai | TripAsia' -> 'Chiang Mai Travel Guide: Getting There and Around | TripAsia'
+2026-12-30 23:44:02 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '404' -> '200'
+2026-12-30 23:44:02 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'no' -> 'yes'
+2026-12-30 23:44:03 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00136-00141.txt

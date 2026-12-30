@@ -1,0 +1,35 @@
+Subject: [SEO monitor] HIGH: 6 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+6 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2026-12-30 23:43:14 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, nofollow)
+    new: index (meta: index, follow)
+    detected: 2026-12-30 23:43:13 UTC
+  [MEDIUM] follow directive
+    old: nofollow (meta: noindex, nofollow)
+    new: follow (meta: index, follow)
+    detected: 2026-12-30 23:43:13 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [MEDIUM] title
+    old: How to Get to Chiang Mai | TripAsia
+    new: Chiang Mai Travel Guide: Getting There and Around | TripAsia
+    detected: 2026-12-30 23:43:15 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [MEDIUM] HTTP status
+    old: 404
+    new: 200
+    detected: 2026-12-30 23:43:24 UTC
+  [MEDIUM] in sitemap
+    old: no
+    new: yes
+    detected: 2026-12-30 23:43:24 UTC
