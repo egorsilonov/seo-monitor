@@ -375,3 +375,11 @@
 2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | index directive | 'noindex (meta: noindex, follow)' -> 'index (meta: index, follow)'
 2026-12-29 23:46:29 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | H1 | 'Phuket to Krabi by bus, train and plane' -> 'Phuket to Krabi'
 2026-12-29 23:46:30 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00114-00121.txt
+2026-12-30 06:44:15 UTC INFO Reading 3 URL(s) again to confirm changes
+2026-12-30 06:44:50 UTC INFO Check done: 12 pages, 23 requests, 53s, 5 change(s)
+2026-12-30 06:44:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/' -> '(none)'
+2026-12-30 06:44:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | index directive | 'index (meta: index, follow)' -> 'noindex (meta: noindex, nofollow)'
+2026-12-30 06:44:50 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | follow directive | 'follow (meta: index, follow)' -> 'nofollow (meta: noindex, nofollow)'
+2026-12-30 06:44:50 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | title | "Thailand's overnight trains: a practical guide | TripAsia" -> 'Thailand Overnight Trains: Classes, Routes and Tips | TripAsia'
+2026-12-30 06:44:50 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | H1 | 'Bangkok to Siem Reap' -> 'Cheap tickets from Bangkok to Siem Reap'
+2026-12-30 06:44:51 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00122-00126.txt

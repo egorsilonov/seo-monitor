@@ -1,0 +1,29 @@
+Subject: [SEO monitor] HIGH: 5 change(s) on 3 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+5 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+    new: (none)
+    detected: 2026-12-30 06:44:02 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [HIGH] index directive
+    old: index (meta: index, follow)
+    new: noindex (meta: noindex, nofollow)
+    detected: 2026-12-30 06:44:09 UTC
+  [HIGH] follow directive
+    old: follow (meta: index, follow)
+    new: nofollow (meta: noindex, nofollow)
+    detected: 2026-12-30 06:44:09 UTC
+  [MEDIUM] title
+    old: Thailand's overnight trains: a practical guide | TripAsia
+    new: Thailand Overnight Trains: Classes, Routes and Tips | TripAsia
+    detected: 2026-12-30 06:44:09 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] H1
+    old: Bangkok to Siem Reap
+    new: Cheap tickets from Bangkok to Siem Reap
+    detected: 2026-12-30 06:44:13 UTC
