@@ -1,0 +1,35 @@
+Subject: [SEO monitor] HIGH: 6 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+6 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [HIGH] canonical
+    old: https://staging.tripasia.example/routes/bangkok-to-pattaya
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+    detected: 2026-12-31 23:42:35 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi (final status: 200)
+    detected: 2026-12-31 23:42:41 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] title
+    old: undefined | TripAsia
+    new: Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia
+    detected: 2026-12-31 23:42:31 UTC
+  [MEDIUM] H1
+    old: undefined
+    new: Travel to Krabi
+    detected: 2026-12-31 23:42:31 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [MEDIUM] HTTP status
+    old: 404
+    new: 200
+    detected: 2026-12-31 23:42:39 UTC
+  [MEDIUM] in sitemap
+    old: no
+    new: yes
+    detected: 2026-12-31 23:42:39 UTC
