@@ -1,0 +1,31 @@
+Subject: [SEO monitor] HIGH: 5 change(s) on 4 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+5 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [HIGH] HTTP status
+    old: 200
+    new: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai (final status: 200)
+    detected: 2026-12-31 06:41:41 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [HIGH] index directive
+    old: index (meta: index, follow)
+    new: noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)
+    detected: 2026-12-31 06:41:46 UTC
+  [HIGH] follow directive
+    old: follow (meta: index, follow)
+    new: nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)
+    detected: 2026-12-31 06:41:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [MEDIUM] in sitemap
+    old: no
+    new: yes
+    detected: 2026-12-31 06:41:34 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] H1
+    old: Hanoi to Sapa
+    new: Hanoi to Sapa by bus, train and plane
+    detected: 2026-12-31 06:41:44 UTC
