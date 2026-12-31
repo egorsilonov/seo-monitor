@@ -412,3 +412,22 @@
 2026-12-31 06:42:24 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | index directive | 'index (meta: index, follow)' -> 'noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)'
 2026-12-31 06:42:24 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | follow directive | 'follow (meta: index, follow)' -> 'nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)'
 2026-12-31 06:42:25 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00142-00146.txt
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/ | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Changed but not alerted: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | robots_source | 'meta: index, follow' -> 'meta: index,follow'
+2026-12-31 17:18:49 UTC INFO Reading 6 URL(s) again to confirm changes
+2026-12-31 17:19:28 UTC INFO Check done: 13 pages, 26 requests, 56s, 9 change(s)
+2026-12-31 17:19:28 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | title | 'Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia' -> 'undefined | TripAsia'
+2026-12-31 17:19:28 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | H1 | 'Travel to Krabi' -> 'undefined'
+2026-12-31 17:19:28 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai (final status: 200)' -> '200'
+2026-12-31 17:19:28 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya' -> 'https://staging.tripasia.example/routes/bangkok-to-pattaya'
+2026-12-31 17:19:28 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | H1 | 'Hanoi to Sapa by bus, train and plane' -> 'Hanoi to Sapa'
+2026-12-31 17:19:28 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '200' -> '404'
+2026-12-31 17:19:28 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'yes' -> 'no'
+2026-12-31 17:19:28 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | index directive | 'noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)' -> 'index (meta: index,follow)'
+2026-12-31 17:19:28 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | follow directive | 'nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)' -> 'follow (meta: index,follow)'
+2026-12-31 17:19:29 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00147-00155.txt

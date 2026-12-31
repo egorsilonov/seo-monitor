@@ -1,0 +1,51 @@
+Subject: [SEO monitor] HIGH: 9 change(s) on 6 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+9 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+    new: https://staging.tripasia.example/routes/bangkok-to-pattaya
+    detected: 2026-12-31 17:18:45 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2026-12-31 17:18:48 UTC
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2026-12-31 17:18:48 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [MEDIUM] title
+    old: Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia
+    new: undefined | TripAsia
+    detected: 2026-12-31 17:18:41 UTC
+  [MEDIUM] H1
+    old: Travel to Krabi
+    new: undefined
+    detected: 2026-12-31 17:18:41 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai (final status: 200)
+    new: 200
+    detected: 2026-12-31 17:18:44 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [MEDIUM] H1
+    old: Hanoi to Sapa by bus, train and plane
+    new: Hanoi to Sapa
+    detected: 2026-12-31 17:18:47 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [MEDIUM] index directive
+    old: noindex (meta: index, follow; X-Robots-Tag: noindex, nofollow)
+    new: index (meta: index,follow)
+    detected: 2026-12-31 17:18:49 UTC
+  [MEDIUM] follow directive
+    old: nofollow (meta: index, follow; X-Robots-Tag: noindex, nofollow)
+    new: follow (meta: index,follow)
+    detected: 2026-12-31 17:18:49 UTC
