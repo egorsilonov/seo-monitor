@@ -455,3 +455,16 @@
 2027-01-01 07:09:27 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi' -> '(none)'
 2027-01-01 07:09:27 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | index directive | 'index (meta: index, follow)' -> 'noindex (meta: noindex, follow)'
 2027-01-01 07:09:28 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00162-00164.txt
+2027-01-01 17:33:50 UTC INFO Reading 9 URL(s) again to confirm changes
+2027-01-01 17:34:32 UTC INFO Check done: 13 pages, 29 requests, 59s, 10 change(s)
+2027-01-01 17:34:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | in sitemap | 'no' -> 'yes'
+2027-01-01 17:34:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi' -> '(none)'
+2027-01-01 17:34:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi'
+2027-01-01 17:34:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | index directive | 'noindex (meta: noindex, follow)' -> 'index (meta: index, follow)'
+2027-01-01 17:34:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains | H1 | "Thailand's overnight trains: a practical guide" -> '(none)'
+2027-01-01 17:34:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | title | 'Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia' -> 'Bangkok to Chiang Mai Bus and Train Tickets 2027 | TripAsia'
+2027-01-01 17:34:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | title | 'Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia' -> 'Cheap Bangkok to Pattaya Tickets | TripAsia'
+2027-01-01 17:34:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | HTTP status | '200' -> '404'
+2027-01-01 17:34:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'yes' -> 'no'
+2027-01-01 17:34:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | HTTP status | '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi (final status: 200)' -> '200'
+2027-01-01 17:34:33 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00165-00174.txt

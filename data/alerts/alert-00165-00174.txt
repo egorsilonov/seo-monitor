@@ -1,0 +1,61 @@
+Subject: [SEO monitor] HIGH: 10 change(s) on 9 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+10 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+    new: (none)
+    detected: 2027-01-01 17:33:41 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+    detected: 2027-01-01 17:33:42 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [HIGH] H1
+    old: Thailand's overnight trains: a practical guide
+    new: (none)
+    detected: 2027-01-01 17:33:44 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+  [HIGH] HTTP status
+    old: 200
+    new: 404
+    detected: 2027-01-01 17:33:49 UTC
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2027-01-01 17:33:49 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [MEDIUM] in sitemap
+    old: no
+    new: yes
+    detected: 2027-01-01 17:33:39 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [MEDIUM] index directive
+    old: noindex (meta: noindex, follow)
+    new: index (meta: index, follow)
+    detected: 2027-01-01 17:33:43 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [MEDIUM] title
+    old: Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia
+    new: Bangkok to Chiang Mai Bus and Train Tickets 2027 | TripAsia
+    detected: 2027-01-01 17:33:45 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [MEDIUM] title
+    old: Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia
+    new: Cheap Bangkok to Pattaya Tickets | TripAsia
+    detected: 2027-01-01 17:33:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
+  [MEDIUM] HTTP status
+    old: 301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi (final status: 200)
+    new: 200
+    detected: 2027-01-01 17:33:50 UTC
