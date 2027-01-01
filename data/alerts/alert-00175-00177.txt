@@ -1,0 +1,21 @@
+Subject: [SEO monitor] MEDIUM: 3 change(s) on 3 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+3 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
+  [MEDIUM] H1
+    old: (none)
+    new: Thailand's overnight trains: a practical guide
+    detected: 2027-01-01 23:48:59 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai
+  [MEDIUM] title
+    old: Bangkok to Chiang Mai Bus and Train Tickets 2027 | TripAsia
+    new: Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia
+    detected: 2027-01-01 23:49:00 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] H1
+    old: Bangkok to Siem Reap
+    new: Cheap tickets from Bangkok to Siem Reap
+    detected: 2027-01-01 23:49:02 UTC
