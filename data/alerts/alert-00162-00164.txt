@@ -1,0 +1,21 @@
+Subject: [SEO monitor] HIGH: 3 change(s) on 3 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+3 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/about
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2027-01-01 07:08:39 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi
+    new: (none)
+    detected: 2027-01-01 07:08:42 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+  [HIGH] index directive
+    old: index (meta: index, follow)
+    new: noindex (meta: noindex, follow)
+    detected: 2027-01-01 07:08:43 UTC

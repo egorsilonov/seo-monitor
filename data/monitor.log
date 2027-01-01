@@ -449,3 +449,9 @@
 2026-12-31 23:43:18 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta | in sitemap | 'no' -> 'yes'
 2026-12-31 23:43:18 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi | HTTP status | '200' -> '301 → https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi (final status: 200)'
 2026-12-31 23:43:19 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00156-00161.txt
+2027-01-01 07:08:52 UTC INFO Reading 3 URL(s) again to confirm changes
+2027-01-01 07:09:27 UTC INFO Check done: 13 pages, 24 requests, 53s, 3 change(s)
+2027-01-01 07:09:27 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/about | in sitemap | 'yes' -> 'no'
+2027-01-01 07:09:27 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi' -> '(none)'
+2027-01-01 07:09:27 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping | index directive | 'index (meta: index, follow)' -> 'noindex (meta: noindex, follow)'
+2027-01-01 07:09:28 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00162-00164.txt
