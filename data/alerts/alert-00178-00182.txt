@@ -1,0 +1,33 @@
+Subject: [SEO monitor] HIGH: 5 change(s) on 5 URL(s), tripasia-test-site-974959403130.asia-southeast1.run.app
+
+5 SEO change(s) on https://tripasia-test-site-974959403130.asia-southeast1.run.app
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+  [HIGH] canonical
+    old: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+    new: https://staging.tripasia.example/destinations/chiang-mai
+    detected: 2027-01-02 06:39:45 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+  [HIGH] canonical
+    old: (none)
+    new: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi
+    detected: 2027-01-02 06:39:46 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
+  [HIGH] in sitemap
+    old: yes
+    new: no
+    detected: 2027-01-02 06:39:53 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
+  [MEDIUM] title
+    old: Cheap Bangkok to Pattaya Tickets | TripAsia
+    new: Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia
+    detected: 2027-01-02 06:39:51 UTC
+
+https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
+  [MEDIUM] H1
+    old: Cheap tickets from Bangkok to Siem Reap
+    new: Bangkok to Siem Reap
+    detected: 2027-01-02 06:39:52 UTC

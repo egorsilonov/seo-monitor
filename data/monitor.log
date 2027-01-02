@@ -474,3 +474,11 @@
 2027-01-01 23:49:39 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai | title | 'Bangkok to Chiang Mai Bus and Train Tickets 2027 | TripAsia' -> 'Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia'
 2027-01-01 23:49:39 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | H1 | 'Bangkok to Siem Reap' -> 'Cheap tickets from Bangkok to Siem Reap'
 2027-01-01 23:49:40 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00175-00177.txt
+2027-01-02 06:39:54 UTC INFO Reading 5 URL(s) again to confirm changes
+2027-01-02 06:40:32 UTC INFO Check done: 12 pages, 24 requests, 54s, 5 change(s)
+2027-01-02 06:40:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai | canonical | 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai' -> 'https://staging.tripasia.example/destinations/chiang-mai'
+2027-01-02 06:40:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi | canonical | '(none)' -> 'https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi'
+2027-01-02 06:40:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya | title | 'Cheap Bangkok to Pattaya Tickets | TripAsia' -> 'Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia'
+2027-01-02 06:40:32 UTC WARNING ALERT [MEDIUM] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap | H1 | 'Cheap tickets from Bangkok to Siem Reap' -> 'Bangkok to Siem Reap'
+2027-01-02 06:40:32 UTC WARNING ALERT [HIGH] https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa | in sitemap | 'yes' -> 'no'
+2027-01-02 06:40:33 UTC INFO Email sent to 1 recipient(s), copy in state/data/alerts/alert-00178-00182.txt
